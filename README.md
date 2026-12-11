@@ -47,7 +47,7 @@ The script writes `results/reproduced_metrics.csv` and checks it against `result
 
 - The exact scoring commands for the four domains were not retained and cannot be recovered; tool versions, model data, allele lists, support rules, and the frozen scores are reported, but the scores cannot be regenerated end to end from the public materials alone.
 
-- The bootstrap / rank-probability outputs are supplied as frozen reference results. Their generation scripts are not in this compact repository, and the single experimental seed was not fully recorded.
+- The bootstrap / rank-probability outputs are supplied as frozen reference results. Their deterministic generation scripts and seed family (20260831) are retained by the author and are not in this compact repository.
 - BigMHC-IM is not in the primary panel. Its rows in `reference_metrics.csv` are supplement transparency only; the reproduction script checks the five primary views.
 - Response definitions follow the public study-specific assay information and are not assumed to be biologically identical across trials.
 - The endpoint is vaccine-induced immune response, not clinical benefit.
