@@ -1,6 +1,6 @@
 # Neoantigen Evidence Transport
 
-Reproducibility repository for **"Benchmarking Neoantigen Prioritization Across Personalized Cancer Vaccine Evidence Domains Reveals Endpoint-Dependent Method Choice"** (CMPB submission, 2026-09-18).
+Reproducibility repository for **"Benchmarking Neoantigen Prioritization Across Personalized Cancer Vaccine Evidence Domains and the Limits of a Stable Universal Ordering"**.
 
 This repository is a benchmark, not a new predictor. It compares five existing HLA-I scoring views across four personalized cancer-vaccine evidence domains, on two endpoints:
 
@@ -45,7 +45,9 @@ The script writes `results/reproduced_metrics.csv` and checks it against `result
 
 ## Important scope boundaries
 
-- The bootstrap / rank-probability outputs are supplied as frozen reference results. Their deterministic generation scripts and seed family (20260831) are preserved in the full project archive and are not in this compact repository.
+- The exact scoring commands for the four domains were not retained and cannot be recovered; tool versions, model data, allele lists, support rules, and the frozen scores are reported, but the scores cannot be regenerated end to end from the public materials alone.
+
+- The bootstrap / rank-probability outputs are supplied as frozen reference results. Their generation scripts are not in this compact repository, and the single experimental seed was not fully recorded.
 - BigMHC-IM is not in the primary panel. Its rows in `reference_metrics.csv` are supplement transparency only; the reproduction script checks the five primary views.
 - Response definitions follow the public study-specific assay information and are not assumed to be biologically identical across trials.
 - The endpoint is vaccine-induced immune response, not clinical benefit.
